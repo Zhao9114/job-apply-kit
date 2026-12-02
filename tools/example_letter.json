@@ -1,0 +1,11 @@
+{
+  "recipient": ["Hiring Team", "Example Company"],
+  "greeting": "Dear Hiring Manager,",
+  "paragraphs": [
+    "The Software Engineer Intern role at Example Company caught my eye because (one specific thing from the posting). I'm a computer science student graduating in (month year), and I'd love to bring my (kind of) experience to your team.",
+    "(Paragraph 2: one real project or job from master.json that matches the role, 3 to 4 sentences, with a concrete detail.)",
+    "(Paragraph 3: what you learned from your work, in your own words.)",
+    "I'd love the chance to chat about the role and what your team is building."
+  ],
+  "signoff": "Sincerely,"
+}

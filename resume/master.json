@@ -1,0 +1,45 @@
+{
+  "_note": "PLACEHOLDER. /job-apply-setup replaces this with the applicant's real facts. Everything in this file must be true; tailored resumes may only pick, order and trim from it.",
+  "name": "Your Name",
+  "contact": {
+    "location": "City, ST",
+    "email": "you@example.com",
+    "phone": "+1 (555) 000-0000",
+    "github": "github.com/your-handle",
+    "linkedin": "linkedin.com/in/your-handle",
+    "portfolio": ""
+  },
+  "summaries": {
+    "general": "One or two sentences about the kind of engineer you are, built only from the facts below.",
+    "fullstack": "Full-stack variant of the summary.",
+    "mobile": "Mobile variant of the summary.",
+    "data": "Data variant of the summary."
+  },
+  "education": [
+    {"school": "Your University", "location": "City, ST", "degree": "Bachelor of Science in Computer Science", "dates": "Expected May 2027", "honors": ""}
+  ],
+  "experience": [
+    {
+      "id": "acme-intern", "org": "Acme Corp", "title": "Software Engineering Intern", "location": "City, ST", "dates": "May 2026 to Aug 2026",
+      "bullets": [
+        {"id": "api", "tags": ["backend", "web"], "text": "Built a REST API (describe what, with which tools, and the real result)."},
+        {"id": "dashboard", "tags": ["frontend", "web"], "text": "Shipped a dashboard feature (describe what and the real result)."}
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "photo-app", "name": "Project Name", "subtitle": "One-line description", "tech": "Flutter, SQLite", "year": "2026", "tags": ["mobile"],
+      "bullets": [
+        {"id": "app", "text": "What you built and for whom."},
+        {"id": "ml", "text": "The hardest technical part and how you solved it."}
+      ]
+    }
+  ],
+  "skills": {
+    "Frontend": ["React", "TypeScript"],
+    "Backend & Data": ["Node.js", "PostgreSQL"],
+    "Infra & Tools": ["Docker", "Git"],
+    "Languages": ["Python", "JavaScript"]
+  }
+}

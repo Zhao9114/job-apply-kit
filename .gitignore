@@ -1,0 +1,6 @@
+*.aux
+*.log
+*.out
+claims.txt
+rows_*.csv
+__pycache__/

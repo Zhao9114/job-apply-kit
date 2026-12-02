@@ -1,0 +1,8 @@
+{
+  "first": "Alex", "last": "Rivera", "full": "Alex Rivera", "preferred": "Alex",
+  "email": "alex.rivera@example.com", "phone": "+1 (555) 010-0100",
+  "linkedin": "https://www.linkedin.com/in/example", "github": "https://github.com/example", "portfolio": "",
+  "city": "Springfield", "location": "Springfield, IL", "zip": "00000",
+  "school": "Example State University", "degree": "Bachelor of Science, Computer Science", "major": "Computer Science",
+  "gpa": "3.5", "grad": "May 2027", "company": "Example State University"
+}
